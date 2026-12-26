@@ -2,9 +2,6 @@
 
 A full-stack web app to add, view, update and delete student records. Built as Task 2 of the Auspify Technologies Full Stack Development Internship.
 
-**Live demo:** <add your Vercel link>  
-**API:** <add your Render link>
-
 ## Features
 - Add students with name, roll number, department, year, email and phone
 - View all students in a table, with live search by name, roll number or department
