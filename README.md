@@ -42,6 +42,14 @@ npm run dev
 
 ## Screenshots
 See the `screenshots/` folder.
+![Home page (dark)](screenshots/01-home-dark.png)
+![Home page (light)](screenshots/02-home-light.png)
+![Add student](screenshots/03-add-student.png)
+![Student details](screenshots/04-view-details.png)
+![Edit student](screenshots/05-edit-student.png)
+![Search and filter](screenshots/06-search-filter.png)
+![Duplicate roll number error](screenshots/07-duplicate-error.png)
+![Delete confirmation](screenshots/08-delete-confirm.png)
 
 ## Author
 Sai Sanjay Patil
